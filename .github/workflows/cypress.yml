@@ -28,6 +28,6 @@ jobs:
         env:
           # For recording and parallelization to work you must set your CYPRESS_RECORD_KEY
           # in GitHub repo → Settings → Secrets → Actions
-          CYPRESS_RECORD_KEY: 31010377-75bb-4103-8262-04f4d0b9fa3d
+          CYPRESS_RECORD_KEY: ${{ secrets.CYPRESS_RECORD_KEY }}
           # Creating a token https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token
-          GITHUB_TOKEN: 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
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
