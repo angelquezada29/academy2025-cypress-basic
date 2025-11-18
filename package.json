@@ -15,7 +15,7 @@
     "cy:spec": "cypress run --spec **/*.spec.js",
     "cy:reporter": "cypress run --reporter reporters/lippia-reporter/lippia-reporter.js",
     "cy:local": "cypress run",
-    "cy:run": "cypress run --record --key projectId",
+    "cy:run": "cypress run --record --key 31010377-75bb-4103-8262-04f4d0b9fa3d",
     "orchestrate:help": "node scripts/runOrchestration.js help",
     "orchestrate:full": "node scripts/runOrchestration.js full",
     "orchestrate:complete": "node scripts/runOrchestration.js complete",

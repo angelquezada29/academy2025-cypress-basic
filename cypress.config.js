@@ -229,7 +229,7 @@ module.exports = defineConfig({
     hideXHRInCommandLog: false,
     specPattern: ["cypress/e2e/features/*.feature", "cypress/e2e/features/*.spec.js"],
     baseUrl: "https://www.saucedemo.com",
-    projectId: "Id_Key",
+    projectId: "i58v6p",
     viewportWidth: 1920,
     viewportHeight: 1080,
     chromeWebSecurity: false,
